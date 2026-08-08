@@ -1,0 +1,7 @@
+interface:
+  display_name: "Software Factory"
+  short_description: "Route complex software work with durable review"
+  default_prompt: "Use $software-factory to route and execute this software change with proportional planning, durable state, vertical slices, and evidence."
+
+policy:
+  allow_implicit_invocation: true
